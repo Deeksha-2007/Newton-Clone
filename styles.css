@@ -1,0 +1,975 @@
+* {
+
+    padding: 0;
+  
+    margin: 0;
+  
+    box-sizing: border-box;
+  
+    line-height: 160%;
+  
+    font-family: sans-serif;
+  
+  }
+  
+   
+  
+  .orange-header {
+  
+    background-color: #f37216;
+  
+    height: 5rem;
+  
+    width: 100%;
+  
+    padding: 0.3125rem;
+  
+    text-align: center;
+  
+    position: fixed;
+  
+    display: flex;
+  
+    flex-direction: column;
+  
+    z-index: 1;
+  
+  }
+  
+  .orange-heading {
+  
+    justify-content: center;
+  
+    padding: 1rem;
+  
+    display: flex;
+  
+    gap: 0.5rem;
+  
+    font-size: 1.05rem;
+  
+    font-weight: bold;
+  
+  }
+  
+   
+  
+  .blank {
+  
+    display: flex;
+  
+    background-color: antiquewhite;
+  
+    height: 8.4375rem;
+  
+  }
+  
+   
+  
+  .application-alert,
+  
+  .miss-chance {
+  
+    color: white;
+  
+  }
+  
+   
+  
+  .navbar {
+  
+    display: flex;
+  
+    width: 100%;
+  
+    justify-content: space-evenly;
+  
+    border: 0.03125rem solid;
+  
+    border-radius: 0.3125rem;
+  
+    margin-top: 0.25rem;
+  
+    padding: 0.25rem;
+  
+    position: fixed;
+  
+    top: 5rem;
+  
+    background-color: whitesmoke;
+  
+    align-items: center;
+  
+    height: 3rem;
+  
+    z-index: 1;
+  
+  }
+  
+   
+  
+  .home-anchor-tag {
+  
+    color: blue;
+  
+  }
+  
+   
+  
+  .apply-now {
+  
+    height: 1.75rem;
+  
+    padding: 0.125rem;
+  
+    background-color: #3271f0;
+  
+    color: white;
+  
+    border-radius: 5%;
+  
+  }
+  
+   
+  
+  .image-container {
+  
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+  
+      url("https://content.jdmagicbox.com/comp/sonepat/e2/9999px130.x130.231106183008.w5e2/catalogue/newton-school-of-technology-bahalgarh-sonepat-colleges-lv1oan7n9e.jpg");
+  
+    background-size: cover;
+  
+    background-repeat: no-repeat;
+  
+    background-position: center;
+  
+    width: 100%;
+  
+    height: 42rem;
+  
+    padding: 5rem 2rem;
+  
+    box-sizing: border-box;
+  
+    border-radius: 1%;
+  
+  }
+  
+   
+  
+  .image-box {
+  
+    padding: 0 3rem;
+  
+  }
+  
+   
+  
+  .yellow {
+  
+    color: rgb(247, 247, 160);
+  
+    font-weight: bolder;
+  
+    font-size: 2rem;
+  
+  }
+  
+   
+  
+  .whitemain {
+  
+    font-size: 2.5rem;
+  
+    color: white;
+  
+    font-weight: bolder;
+  
+  }
+  
+   
+  
+  .white {
+  
+    color: white;
+  
+    font-weight: bolder;
+  
+    font-size: 2rem;
+  
+  }
+  
+   
+  
+  .program {
+  
+    margin-top: 1.5rem;
+  
+    margin-bottom: 1rem;
+  
+    text-align: center;
+  
+    padding-left: 1.25rem;
+  
+    font-size: 2rem;
+  
+    line-height: 160%;
+  
+    font-weight: bolder;
+  
+  }
+  
+   
+  
+  .b-campus,
+  
+  .delhi,
+  
+  .pune {
+  
+    font-size: 2rem;
+  
+    font-weight: 600;
+  
+    text-align: center;
+  
+  }
+  
+   
+  
+  .bengaluru-image {
+  
+    padding: 0 1rem;
+  
+    display: flex;
+  
+    margin: 0 auto;
+  
+    border-radius: 5%;
+  
+    max-width: 100%;
+  
+    height: auto;
+  
+    object-fit: cover;
+  
+    transition: transform 0.3s ease;
+  
+  }
+  
+   
+  
+  .bengaluru-image:hover {
+  
+    transform: scale(1.05);
+  
+  }
+  
+   
+  
+  .delhi-pune {
+  
+    margin: 0 auto;
+  
+    display: flex;
+  
+    gap: 1rem;
+  
+    padding: 1.25rem;
+  
+    justify-content: center;
+  
+    flex-wrap: wrap;
+  
+  }
+  
+   
+  
+  .delhi-image {
+  
+    width: 33.75rem;
+  
+    height: 22rem;
+  
+    border-radius: 2.5%;
+  
+    object-fit: cover;
+  
+    transition: transform 0.3s ease;
+  
+  }
+  
+   
+  
+  .pune-image {
+  
+    width: 33.75rem;
+  
+    height: 22rem;
+  
+    border-radius: 2.5%;
+  
+    object-fit: cover;
+  
+    transition: transform 0.3s ease;
+  
+  }
+  
+   
+  
+  .delhi-image:hover,
+  
+  .pune-image:hover {
+  
+    transform: scale(1.05);
+  
+  }
+  
+   
+  
+  .outcomes {
+  
+    padding: 1rem;
+  
+    margin-top: 2rem;
+  
+    display: flex;
+  
+    flex-direction: column;
+  
+  }
+  
+   
+  
+  .outcome {
+  
+    display: flex;
+  
+    gap: 1.25rem;
+  
+    padding: 1rem;
+  
+    margin-left: 2rem;
+  
+    margin-right: 2rem;
+  
+    justify-content: space-around;
+  
+    flex-wrap: wrap;
+  
+  }
+  
+   
+  
+  .summercode,
+  
+  .icpc {
+  
+    border-radius: 5%;
+  
+    padding: 0.75rem;
+  
+    text-align: center;
+  
+    flex: 1 1 250px;
+  
+  }
+  
+  .bold {
+  
+    font-weight: bolder;
+  
+    font-size: 1.25rem;
+  
+  }
+  
+  .light {
+  
+    color: #5b6271;
+  
+    font-weight: bold;
+  
+  }
+  
+  .summercode {
+  
+    background-color: rgb(248, 248, 153);
+  
+  }
+  
+   
+  
+  .icpc {
+  
+    background-color: rgb(243, 145, 243);
+  
+  }
+  
+   
+  
+  .outcome-button {
+  
+    padding: 0.35rem;
+  
+    border-radius: 10%;
+  
+    background-color: #101828;
+  
+    color: azure;
+  
+    text-align: center;
+  
+    cursor: pointer;
+  
+    max-width: 200px;
+  
+    margin: 0 auto;
+  
+  }
+  
+   
+  
+  .placed {
+  
+    margin-top: 2.5rem;
+  
+    text-align: center;
+  
+    font-size: 2.5rem;
+  
+  }
+  
+   
+  
+  .maang {
+  
+    margin: 0 auto;
+  
+    text-align: center;
+  
+    padding: 0.625rem;
+  
+    color: #5b6271;
+  
+  }
+  
+   
+  
+  .button {
+  
+    display: flex;
+  
+    justify-content: center;
+  
+  }
+  
+   
+  
+  .apply {
+  
+    padding: 0.625rem;
+  
+    background-color: #3271f0;
+  
+    border: none;
+  
+    color: aliceblue;
+  
+  }
+  
+   
+  
+  .hiring-status,
+  
+  .hiring-status2 {
+  
+    padding-top: 3.125rem;
+  
+    display: flex;
+  
+    justify-content: space-evenly;
+  
+    flex-wrap: wrap;
+  
+  }
+  
+   
+  
+  .hiring-status {
+  
+    margin-bottom: 3rem;
+  
+  }
+  
+   
+  
+  .rate,
+  
+  .partners {
+  
+    font-size: 2.5rem;
+  
+    color: #3271f0;
+  
+  }
+  
+   
+  
+  .heading-testimonals {
+  
+    background-color: #e5f1ff;
+  
+    padding: 1.5rem;
+  
+    padding-top: 4.2rem;
+  
+    padding-bottom: 4rem;
+  
+  }
+  
+   
+  
+  .testimonals {
+  
+    display: flex;
+  
+    gap: 1.25rem;
+  
+    padding: 1.5rem;
+  
+    justify-content: space-evenly;
+  
+    flex-wrap: wrap;
+  
+  }
+  
+   
+  
+  .testimonals1,
+  
+  .testimonals2,
+  
+  .testimonals3 {
+  
+    border-radius: 0.25rem;
+  
+    padding: 1rem;
+  
+    background-color: white;
+  
+    margin-top: 1rem;
+  
+    height: 20rem;
+  
+    display: flex;
+  
+    flex-direction: column;
+  
+    justify-content: space-around;
+  
+    flex: 1 1 300px;
+  
+  }
+  
+   
+  
+  .blue {
+  
+    font-size: 1.25rem;
+  
+    color: #3271f0;
+  
+    font-weight: bolder;
+  
+  }
+  
+   
+  
+  .VIEWS {
+  
+    font-size: 1.75rem;
+  
+    font-weight: bolder;
+  
+  }
+  
+   
+  
+  .nst-info {
+  
+    display: flex;
+  
+    background-color: black;
+  
+    color: white;
+  
+    padding: 1.25rem;
+  
+    padding-left: 7rem;
+  
+    justify-content: space-between;
+  
+    flex-wrap: wrap;
+  
+  }
+  
+  .join {
+  
+    color: aliceblue;
+  
+    background-color: #0673f9;
+  
+    padding: 0.5rem;
+  
+    border-radius: 0.45rem;
+  
+    margin-left: 1.5rem;
+  
+  }
+  
+  .tele-logo {
+  
+    height: 10rem;
+  
+  }
+  
+   
+  
+  .footer-section1 {
+  
+    color: #7b869d;
+  
+    margin-top: 0.3125rem;
+  
+    padding: 2rem;
+  
+  }
+  
+  .footer-section3 {
+  
+    color: #7b869d;
+  
+    /* margin-top: 0.3125rem; */
+  
+    padding: 2rem;
+  
+  }
+  
+   
+  
+  .footer-section2 {
+  
+    padding-top: 0.625rem;
+  
+    padding-right: 1rem;
+  
+    text-align: right;
+  
+  }
+  
+   
+  
+  .parent-footer {
+  
+    display: flex;
+  
+    justify-content: space-between;
+  
+    padding: 2rem;
+  
+    flex-wrap: wrap;
+  
+    gap: 1rem;
+  
+  }
+  
+   
+  
+  .footer-logo {
+  
+    width: 7.5rem;
+  
+  }
+  
+   
+  
+  .footer {
+  
+    margin-top: 2.5rem;
+  
+    padding: 0.9375rem;
+  
+  }
+  
+   
+  
+  .slider {
+  
+    display: flex;
+  
+    gap: 0.9375rem;
+  
+    animation: slideRigth 15s linear infinite;
+  
+    margin-top: 2.5rem;
+  
+    max-width: 100%;
+  
+    overflow-x: hidden;
+  
+  }
+  
+   
+  
+  @keyframes slideRigth {
+  
+    0% {
+  
+      transform: translateX(-50%);
+  
+    }
+  
+    100% {
+  
+      transform: translateX(0%);
+  
+    }
+  
+  }
+  
+   
+  
+  .smjh-ni-ara {
+  
+    margin-top: 2.5rem;
+  
+    margin-bottom: 4rem;
+  
+  }
+  
+   
+  
+  .sliding-image {
+  
+    width: 17.5rem;
+  
+    max-width: 100%;
+  
+    height: auto;
+  
+  }
+  
+   
+  
+  .limelight {
+  
+    color: #101828;
+  
+    font-size: 2.5rem;
+  
+    font-weight: 600;
+  
+    line-height: 1.2;
+  
+    margin-left: 2rem;
+  
+  }
+  
+   
+  
+  .stay-updated {
+  
+    margin-right: 2rem;
+  
+    color: #5b6271;
+  
+    letter-spacing: 0.015625rem;
+  
+    max-width: 29rem;
+  
+    font-size: 1.25rem;
+  
+    line-height: 160%;
+  
+  }
+  
+   
+  
+  .heading-slider {
+  
+    display: flex;
+  
+    justify-content: space-between;
+  
+    margin: 0.9375rem;
+  
+  }
+  
+   
+  
+  .news {
+  
+    margin-left: 2rem;
+  
+    color: #0673f9;
+  
+    letter-spacing: 0.25rem;
+  
+    font-size: 0.8rem;
+  
+    font-weight: 500;
+  
+    line-height: 160%;
+  
+    padding-left: 1.25rem;
+  
+  }
+  
+   
+  
+  @media (max-width: 1024px) {
+  
+    .delhi-pune {
+  
+      gap: 0.75rem;
+  
+    }
+  
+    .delhi-image {
+  
+      width: 45vw;
+  
+      height: 29.3vw;
+  
+    }
+  
+    .pune-image {
+  
+      width: 45vw;
+  
+      height: 29.3vw;
+  
+    }
+  
+    .bengaluru-image {
+  
+      width: 90vw;
+  
+    }
+  
+  }
+  
+   
+  
+  @media (max-width: 768px) {
+  
+    .delhi-image,
+  
+    .pune-image,
+  
+    .bengaluru-image {
+  
+      width: 100%;
+  
+      height: auto;
+  
+    }
+  
+    .navbar {
+  
+      flex-direction: column;
+  
+      height: auto;
+  
+    }
+  
+    .image-container {
+  
+      height: auto;
+  
+      padding: 2rem 1rem;
+  
+    }
+  
+    .delhi-pune {
+  
+      flex-direction: column;
+  
+      gap: 1rem;
+  
+    }
+  
+    .outcome {
+  
+      flex-direction: column;
+  
+      margin-left: 1rem;
+  
+      margin-right: 1rem;
+  
+    }
+  
+    .hiring-status,
+  
+    .hiring-status2 {
+  
+      flex-direction: column;
+  
+    }
+  
+    .parent-footer {
+  
+      flex-direction: column;
+  
+      padding: 1rem;
+  
+    }
+  
+  }
+  
+   
+  
+  @media (max-width: 480px) {
+  
+    .yellow,
+  
+    .white,
+  
+    .whitemain,
+  
+    .program,
+  
+    .b-campus,
+  
+    .delhi,
+  
+    .pune {
+  
+      font-size: 1.5rem;
+  
+    }
+  
+    .placed {
+  
+      font-size: 2rem;
+  
+    }
+  
+    .limelight {
+  
+      font-size: 2rem;
+  
+      margin-left: 1rem;
+  
+    }
+  
+    .stay-updated {
+  
+      max-width: 100%;
+  
+      margin-right: 1rem;
+  
+    }
+  
+  }
